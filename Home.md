@@ -1,7 +1,8 @@
 Welcome to the CrazyTriggerModule wiki!
 
-
-Here is a project that I was designing for a company when I was doing contract work. the CTM-10 is a spin off of a product I designed many years ago called the TR-7. The only difference is that the CTM-10 is limited in features due to the rotary switch selection as opposed to the TR-7 was programmable so had 16 features + 7 additional features, so 23 features in total.
+### About the CTM-10
+Here is a project that I was designing for a company when I was doing contract work. The company decided to abandoned the project so instead of it collecting dust I decided to make it open-hardware. 
+The CTM-10 is a spin off of a product I designed many many years ago called the TR-7. The CTM-10 was designed to be a smaller feature set of the TR-7 with no programming needed. 
 
 ### Description:
 The CTM-10 is a universal trigger module with multiple features built into one module. The CTM-10 has 3 trigger inputs that can take a constant or pulsed input. The CTM-10 has 3 outputs that are either Constant, Timed, Pulsed, Latching or toggle outputs. The features are selectable using a rotary switch. Currently the firmware has the following:
