@@ -8,3 +8,4 @@ The CTM-10 is a universal trigger module with multiple features built into one m
 can take a constant or pulsed input. The CTM-10 has 3 outputs that are either Constant, Timed, Pulsed, Latching or toggle
 outputs. The features are selectable using a rotary switch.
 
+![drawing of CTM-10](https://github.com/codekey/CrazyTriggerModule/blob/master/Instructions/plug-and-wires.png)
