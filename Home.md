@@ -25,3 +25,6 @@ The CTM-10 is a universal trigger module with multiple features built into one m
 * There is a push button but it was not used in the firmware.
 * One LED for visual indication.
 * The CTM-10 uses low current outputs. If you'd like to drive something that needs high current you'll need to used relays like a Bosche SPDT relay (part# 332209150).
+
+### Firmware
+You can program the PIC16F1503 with the included firmware using a PicKit3/4 or ICD3/4. Refer to the Schematic for the ICSP pinouts.
