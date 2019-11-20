@@ -18,6 +18,7 @@ The CTM-10 is a universal trigger module with multiple features built into one m
 
 ![drawing of CTM-10](https://github.com/codekey/CrazyTriggerModule/blob/master/Instructions/plug-and-wires.png)
 
+### Hardware
 * The CTM-10 uses a Microchip PIC16F1503 microcontroller. 
 * It uses a 10 position rotary switch in which position 1-9 is used to select the different features.
 * There is a push button but it was not used in the firmware.
